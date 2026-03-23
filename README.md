@@ -1,2 +1,2 @@
-# flutter-estudos
+# flutter_estudos
 Estudos do framework Flutter
